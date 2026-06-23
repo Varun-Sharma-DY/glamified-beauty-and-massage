@@ -1,0 +1,6 @@
+{
+  "name": "Glamified Beauty & Massage",
+  "description": "Luxury Nails, Beauty & Wellness in Norwich. Expert BIAB Nails, Lash & Brow treatments, Facials and Massage by therapist Georgia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
